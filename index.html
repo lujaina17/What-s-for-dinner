@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+       <link rel="icon" type="image/png" href="images/favicon.ico" />
+   
+        <title>What's For Dinner</title>
+        
+</head>
+
+<body class="background-color">
+
+   <nav class="navbar navbar-light bg-white shadow-sm">
+  <div class="container d-flex justify-content-between align-items-center">
+
+  
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <div class="rounded-circle main-color d-flex justify-content-center align-items-center me-3"
+           style="width:40px;height:40px;">
+        <i class="fa-solid fa-utensils text-white"></i>
+      </div>
+
+      <div>
+        <h5 class="mb-0 fw-bold">What's For Dinner</h5>
+        <small class="text-muted fs-6">Your daily meal inspiration</small>
+      </div>
+    </a>
+
+    <div class="navi d-flex align-items-center gap-4">
+      <i class="fa-solid fa-bookmark fs-5"></i>
+      <i class="fa-solid fa-clock-rotate-left fs-5"></i>
+      <i class="fa-solid fa-gear fs-5"></i>
+
+
+
+      
+      <img src="./images/avatar-4.jpg"
+           alt="avatar"
+           class="rounded-circle border"
+           style="width:40px;height:40px;object-fit:cover; cursor:pointer;">
+    </div>
+
+  </div>
+</nav>
+
+    </section>
+<img src= alt="">
+   <section class="recipe-section background-color" id="mealCard">
+  <div class="recipe-card " >
+
+    <!-- LEFT IMAGE -->
+    <div class="recipe-img">
+      <img id="imgSource" src="./images/photo-1467003909585-2f8a72700288.avif" alt="recipe" class="recipe-image" >
+
+      <!-- Rating -->
+      <div class="rating" id="rating">
+        ⭐ 4.9 <span id="reviews">(187 reviews)</span>
+      </div>
+
+      <!-- Info Box -->
+      <div class="info-box">
+        <div>
+          <i class="fa-solid fa-clock mainColor"></i>
+          <p>Prep Time<br><strong id="prepTime">10 min</strong></p>
+        </div>
+        <div>
+          <i class="fa-solid fa-fire text-danger"></i>
+          <p >Cook Time<br><strong id="cookTime">15 min</strong></p>
+        </div>
+        <div>
+          <i class="fa-solid fa-users text-info"></i>
+          <p>Servings<br><strong id="servings"> 2 people </strong></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT CONTENT -->
+   <div class="content position-relative ms-3">
+<span id="difficulty" class="bg-success bg-opacity-25 badge text-success "> easy</span>
+<span id="region" class="bg-info bg-opacity-50 badge"> asian</span>
+<div class="d-flex justify-content-between">
+  <h2 class="p-2 pb-0 fw-bolder" id="name">Moussaka</h2>       <div class="saved"><i class="fa-solid fa-bookmark fs-5 me-2 mainColor pt-2 icon-box background-color"></i> <i class="fa-solid fa-share-nodes fs-5 me-5 mainColor pt-2 icon-box background-color "></i></div> 
+</div>
+
+<p id="desc" class="ps-2 text-secondary">Traditional layered eggplant casserole with lamb</p>
+<div id="extend" class="extend rounded-2 p-2 m-auto d-none lightred ">
+  <h5 class="text-danger"><i class="fa-solid fa-triangle-exclamation"></i> Extended Preparation Time</h5>
+  <p class="red mt-2 fs-6">This recipe requires more than 90 minutes to prepare. Plan accordingly!</p>
+</div>
+
+ <div>
+<ul class="nav nav-tabs mt-2 " id="myTab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="ingredients-tab" data-bs-toggle="tab" data-bs-target="#ingredients-tab-pane" type="button" role="tab" aria-controls="ingredients" aria-selected="true"><i class="fa-solid fa-list-check"></i> ingredients</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="Instructions-tab" data-bs-toggle="tab" data-bs-target="#Instructions" type="button" role="tab" aria-controls="Instructions" aria-selected="false"> <i class="fa-solid fa-book-open"></i> Instructions</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="Nutrition-tab" data-bs-toggle="tab" data-bs-target="#Nutrition" type="button" role="tab" aria-controls="Nutrition" aria-selected="false"><i class="fa-solid fa-chart-pie"></i> Nutrition</button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="tips-tab" data-bs-toggle="tab" data-bs-target="#tips" type="button" role="tab" aria-controls="tips" aria-selected="false"><i class="fa-solid fa-lightbulb"></i> Chef's tips</button>
+  </li>
+</ul>
+<div class="tab-content" id="myTabContent">
+  <div class="tab-pane fade show active" id="ingredients-tab-pane" role="tabpanel" aria-labelledby="ingredients-tab">
+   <div class="scroll-area">
+ <ul id="ingredients" class="background-color ">
+        <li >
+           1- Slice eggplants, salt them, and let sit for 30 minutes. Rinse and pat dry.
+        </li>
+        <li> 
+          2-Brush eggplant slices with olive oil, grill or bake until softened.
+        </li>
+        <li>
+          Cook ground lamb with onion and garlic. Add tomatoes, cinnamon, oregano. Simmer 20 minutes.
+        </li>
+        <li>
+          Preheat oven to 180°C (350°F).
+        </li>
+    </ul>
+   </div>
+   
+  </div>
+  <div class="tab-pane fade" id="Instructions" role="tabpanel" aria-labelledby="Instructions-tab">
+    <div class="scroll-area first">
+        <ul id="instructions">
+        <li>
+            1- instructions
+        </li>
+    </ul>
+    </div>
+  
+
+  </div>
+  <div class="tab-pane fade" id="Nutrition" role="tabpanel" aria-labelledby="Nutrition-tab">
+  <div class="scroll-area second">
+    <div class="row">
+    <div class="col-md-6">
+      <div class="d-flex justify-content-between align-items-center">
+        
+        <p class="fs-6"> <i class="fa-solid fa-fire me-2 mainColor "></i>Calories 
+        </p>
+         <p> <span id="calories" >380</span> <span>kcal</span></p>
+      </div>
+    </div>
+     <div class="col-md-6">
+      <div class="d-flex justify-content-between align-items-center">
+        <p class="fs-6" ><i class="fa-solid fa-dumbbell me-2 text-info"></i> Protien
+        </p>
+         <p> <span id="protien" >80</span> <span>g</span></p>
+      </div>
+    </div>
+        <div class="col-md-6">
+      <div class="d-flex justify-content-between align-items-center">
+        <p class="fs-6"><i class="fa-solid fa-wheat-awn me-2 yellow  "></i>Carbohydrates
+        </p>
+         <p> <span id="carbohydrates" >60</span> <span>g</span></p>
+      </div>
+    </div>
+     <div class="col-md-6">
+      <div class="d-flex justify-content-between align-items-center">
+        <p class="fs-6"><i class="fa-solid fa-droplet me-2 text-danger"></i>Fats
+        </p>
+         <p> <span id="fats" >60</span> <span>g</span></p>
+      </div>
+    </div>
+     <div class="col-md-6">
+      <div class="d-flex justify-content-between align-items-center">
+        <p class="fs-6"><i class="fa-solid fa-leaf me-2 text-success "></i>Fiber
+        </p>
+         <p> <span id="fiber" >60</span> <span>g</span></p>
+      </div>
+    </div>
+     <div class="col-md-6">
+      <div class="d-flex justify-content-between align-items-center">
+        <p class="fs-6"><i class="fa-solid fa-cube pink "></i> Sodium
+        </p>
+         <p> <span id="sodium" >60</span> <span>g</span></p>
+      </div>
+    </div>
+   </div>
+  </div>
+    
+  </div>
+   <div class="tab-pane fade" id="tips" role="tabpanel" aria-labelledby="tips-tab">
+    <ul id="tips" class="w-100">
+      <div class="scroll-area third">
+         <li>
+           chef tips
+        </li>
+      </div>
+       
+    </ul>
+  </div>
+</div>
+ </div>  
+
+<button class="btn btn-danger main-color text-white position-absolute start-50 bottom-0 translate-middle-x mb-3" onclick="anotherMeal()"><i class="fa-solid fa-rotate"></i> Try Another Recipe</button>
+  </div>
+</section>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
